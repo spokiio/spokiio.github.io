@@ -7,13 +7,13 @@ first_name: Spok
 last_name: Chiu
 contact_note: >
   The best way to reach me is via email. Please feel free to contact me at <a href="mailto:spokchiu@gmail.com">spokchiu@gmail.com</a>.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  This is my personal website. I am a PhD student in the field of theoretical physics, with a focus on quantum field theory and string theory. I am passionate about exploring the fundamental nature of the universe and understanding the underlying principles that govern it. My research interests include quantum gravity, black holes, and the holographic principle. I am also interested in the intersection of physics and mathematics, particularly in the areas of topology and geometry.
+description: >
+  Personal website of Shengbo Zhao, an undergraduate in Materials Physics at Northwest University, interested in nonequilibrium statistical physics, active matter, and biophysics.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: nonequilibrium statistical physics, active matter, biophysics, soft matter # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: prof_pic.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
