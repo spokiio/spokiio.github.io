@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects and things I build for fun.
+description: Research projects.
 nav: true
 nav_order: 3
-display_categories: [research, fun]
+display_categories: [research]
 horizontal: false
 ---
 
